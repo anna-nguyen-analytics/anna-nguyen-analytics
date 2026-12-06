@@ -10,7 +10,7 @@ My interests lie at the intersection of marketing, consumer research, statistica
 
 ---
 
-## Areas of Interest 🎯
+## Areas of Interest 
 
 - Consumer Behaviour & Customer Insights
 - Quantitative Market Research
@@ -20,7 +20,7 @@ My interests lie at the intersection of marketing, consumer research, statistica
 
 ---
 
-## Technical Skills 🛠️
+## Technical Skills 
 
 | Category | Tools & Techniques |
 |---|---|
@@ -33,7 +33,7 @@ My interests lie at the intersection of marketing, consumer research, statistica
 
 ---
 
-## Beyond Analytics 🌱
+## Beyond Analytics 
 
 I am also a content creator, sharing lifestyle and study vlogs on YouTube. I have built a community of **12K+ subscribers** through authentic storytelling, everyday experiences, and positive inspiration.
 
@@ -41,7 +41,7 @@ I am also a content creator, sharing lifestyle and study vlogs on YouTube. I hav
 
 ---
 
-## Featured Projects 📊
+## Featured Projects 
 
 ### Consumer Insights & Research
 
@@ -64,7 +64,7 @@ I am also a content creator, sharing lifestyle and study vlogs on YouTube. I hav
 
 ---
 
-## Education 🎓
+## Education 
 
 **Macquarie University**  
 Bachelor of Commerce  
