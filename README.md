@@ -41,28 +41,6 @@ I am also a content creator, sharing lifestyle and study vlogs on YouTube. I hav
 
 ---
 
-## Featured Projects 
-
-### Consumer Insights & Research
-
-- [Second-Hand Fashion Consumer Research](PROJECT_LINK)
-- [Shopee Consumer Analysis](PROJECT_LINK)
-- [Grab Consumer Analysis](PROJECT_LINK)
-- [Student Food Choice Research](PROJECT_LINK)
-
-### Marketing & Business Analytics
-
-- [iFood RFM Customer Segmentation](PROJECT_LINK)
-- [Marketing Performance Dashboard](PROJECT_LINK)
-- [Klook Performance Analysis](PROJECT_LINK)
-- [Logitech Performance Analysis](PROJECT_LINK)
-
-### Sales & Retail Analytics
-
-- [Retail Performance Dashboard](PROJECT_LINK)
-- [Sales Analysis](PROJECT_LINK)
-
----
 
 ## Education 
 
@@ -76,8 +54,3 @@ Mathematics Specialisation
 ---
 
 ## Let's Connect
-
-- **LinkedIn:** [Your LinkedIn URL]
-- **Portfolio:** [Your Portfolio Website]
-- **YouTube:** [Your YouTube Channel]
-- **Email:** [Your Professional Email]
