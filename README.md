@@ -37,7 +37,7 @@ My interests lie at the intersection of marketing, consumer research, statistica
 
 I am also a content creator, sharing lifestyle and study vlogs on YouTube. I have built a community of **12K+ subscribers** through authentic storytelling, everyday experiences, and positive inspiration.
 
-[Explore My YouTube Channel](YOUR_YOUTUBE_LINK)
+[Explore My YouTube Channel]([YOUR_YOUTUBE_LINK](https://www.youtube.com/@Annanguyen-thanhnga))
 
 ---
 
